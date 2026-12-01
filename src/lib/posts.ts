@@ -64,6 +64,11 @@ export function getPostsByAuthor(authorSlugOrName: string): PostMeta[] {
   });
 }
 
+export interface PostFAQ {
+  question: string;
+  answer: string;
+}
+
 export interface PostMeta {
   title: string;
   slug: string;
@@ -77,6 +82,7 @@ export interface PostMeta {
   cluster: string;
   isPillar: boolean;
   schemaType: 'TechArticle' | 'BlogPosting' | 'HowTo';
+  faqs?: PostFAQ[];
 }
 
 export interface Post extends PostMeta {
