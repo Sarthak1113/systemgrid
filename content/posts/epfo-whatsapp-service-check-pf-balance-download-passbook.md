@@ -37,18 +37,6 @@ The service was launched on 1st November 2026 (the 74th Foundation Day of the EP
 
 Here is how the new EPFO WhatsApp service works and how you can use it.
 
-**Table of Contents**
-
-- [What is the new EPFO WhatsApp service?](#what-is-the-new-epfo-whatsapp-service)
-- [WhatsApp Number?](#whatsapp-number)
-- [EPFO WhatsApp Service Overview](#epfo-whatsapp-service-overview)
-- [How to check your PF balance on WhatsApp?](#how-to-check-your-pf-balance-on-whatsapp)
-- [How can you download your EPF passbook through WhatsApp?](#how-can-you-download-your-epf-passbook-through-whatsapp)
-- [Can You Check Your Last Five PF Transactions on WhatsApp?](#can-you-check-your-last-five-pf-transactions-on-whatsapp)
-- [What Are the Benefits of EPFO WhatsApp Services?](#what-are-the-benefits-of-epfo-whatsapp-services)
-- [Is the EPFO WhatsApp Service Safe?](#is-the-epfo-whatsapp-service-safe)
-- [Frequently Asked Questions (FAQs)](#frequently-asked-questions-faqs)
-
 ## What is the new EPFO WhatsApp service?
 
 The EPFO WhatsApp service is a digital service which makes it easier for employees across India to access their provident fund services.
