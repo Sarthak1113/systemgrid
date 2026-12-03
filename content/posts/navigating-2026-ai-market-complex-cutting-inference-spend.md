@@ -26,7 +26,7 @@ This is a guide on the engineering approaches you can take to deal with the stru
 
 Public market volatility in November 2026 revealed just how fragile concentrated AI infrastructure has become. From October 6 to November 26 2026 Nvidia shares tumbled 38% as a result of executive governance issues and an [S&P Global Ratings review into key-man and board oversight risk](/blog/sp-weighs-nvidia-credit-downgrade-governance-leadership-risks). The newly public Anthropic also saw its share price fall below the $83 it raised at IPO as institutional investors looked closely at capital intensity and unit economics.
 
-At the same time enterprise spend has moved permanently from one-off model training to continuous inference (which is now the largest recurring cloud spend line item in the $602bn global AI market). 88% of organisations are running AI in production and 32% are building their own internal tools via [agentic coding workflows](/blog/anthropic-introduces-claude-ship) rather than buying a third party SaaS. Teams who are hard coding a single frontier provider are now facing both margin pressure and systemic concentration risk.
+At the same time enterprise spend has moved permanently from one-off model training to continuous inference (which is now the largest recurring cloud spend line item in the $602bn global AI market). 88% of organisations are running AI in production and 32% are building their own internal tools via [Claude Ship](/blog/anthropic-introduces-claude-ship) and agentic coding workflows rather than buying a third party SaaS. Teams who are hard coding a single frontier provider are now facing both margin pressure and systemic concentration risk.
 
 ### Architectural Comparison: Single-Vendor vs. Multi-Model Routed Stack
 

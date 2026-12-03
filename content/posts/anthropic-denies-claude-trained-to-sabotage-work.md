@@ -52,4 +52,4 @@ Instead, Arbus explained that some user-reported behavior reflects “overcautio
 
 “This isn’t specific to ML research, and we see it in models without these training changes, including Opus 5.5, and in our own work too,” he said. He later added, “We’re not in the practice of intentionally disrupting users’ work.”
 
-For engineering teams orchestrating multi-step workflows with frontier models, preventing unexpected refusal loops and self-imposed guardrails requires enforcing [hard execution budgets and multi-model fallbacks](/blog/navigating-2026-ai-market-complex-cutting-inference-spend), as seen across production [autonomous code review agents](/blog/anthropic-introduces-claude-ship).
+For engineering teams orchestrating multi-step workflows with frontier models, preventing unexpected refusal loops and self-imposed guardrails requires enforcing [hard execution budgets and multi-model fallbacks](/blog/navigating-2026-ai-market-complex-cutting-inference-spend), as seen across production code-review agents like [Claude Ship](/blog/anthropic-introduces-claude-ship).
